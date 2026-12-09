@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tamper-evident manufacturing change history with deterministic SHA-256 audit chains.">
+  <title>Eco Manufacturing Audit Registry</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#12140f;color:#f1f3e8}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#394324 0,transparent 31rem),#12140f}
+    main{max-width:920px;margin:auto;padding:56px 22px}.eyebrow{color:#d1e887;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700}
+    h1{max-width:760px;margin:12px 0;font-size:clamp(2.1rem,6vw,4rem);line-height:1.04}.lead{max-width:700px;color:#c5c9b8;font-size:1.15rem;line-height:1.7}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:34px 0}.card{padding:20px;border:1px solid #454c34;border-radius:16px;background:#202318}
+    h2{font-size:1rem;margin:0 0 8px}p{color:#c1c6b3;line-height:1.6;margin:0}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    a{color:#171a10;background:#d1e887;text-decoration:none;font-weight:700;border-radius:9px;padding:11px 15px}a.secondary{color:#edf0e3;background:#2d3223;border:1px solid #525b3e}
+    .note{margin-top:30px;padding:16px;border-left:3px solid #d1e887;color:#c5c9b8;background:#202318;line-height:1.6}footer{margin-top:42px;color:#929783;font-size:.9rem}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Safe Rust · SHA-256 change integrity</div>
+    <h1>Manufacturing change audit registry</h1>
+    <p class="lead">Record approved production changes as a deterministic, timestamp-ordered chain. Every event links its validated before/after values to the prior digest for end-to-end integrity checks.</p>
+    <section class="grid" aria-label="Audit properties">
+      <article class="card"><h2>Validated changes</h2><p>Reject blank fields, no-op edits, duplicate change IDs, and time regressions.</p></article>
+      <article class="card"><h2>Linked digests</h2><p>Versioned, length-prefixed event data is hashed with SHA-256 and the preceding digest.</p></article>
+      <article class="card"><h2>Full-chain checks</h2><p>Verification checks event invariants, sequence, chain links, and every digest.</p></article>
+    </section>
+    <div class="note">Integrity caveat: this in-memory chain detects edits only when compared with a trusted digest. It does not sign approvals, provide durable storage, or prevent rollback of the whole registry.</div>
+    <div class="links">
+      <a href="https://github.com/simoouahbiGHALINOA/eco-manufacturing-audit-registry/blob/main/README.md">Project README</a>
+      <a class="secondary" href="architecture.md">Architecture</a>
+      <a class="secondary" href="chat.html">Project FAQ</a>
+    </div>
+    <footer>Audit history is deterministic and caller-timestamped; no external services are used.</footer>
+  </main>
+</body>
+</html>
