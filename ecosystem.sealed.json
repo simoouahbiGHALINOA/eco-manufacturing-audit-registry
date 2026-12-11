@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-manufacturing-audit-registry",
+  "iv": "YzVAWbPCKdATdQpu",
+  "authTag": "P3CI2rD09Ok3p12dRRUw6A",
+  "ciphertext": "jUlH-13qLDKoPKlUg_kpCJL7n-sfAlGIKR-hGLZ6OK--p7H8GZI8YmxvOjRij50dhXPFuga6CngyKdJMuHvuPxJEhLrWilspRuU7M-dNqnPA4SZe7G-aulgJkBMntqwzr0tXqDkN4qDL_6Gqvm8xJBlv-70aw8KPtyc5--NwI6Ggp_7o_B7SgU6-Afv9vYDaFHwNbNcb74I43a-OdKY0IpwQuyaV-eJgbZdT3xOPbfjkHQjyslb5sXGQ0qRWLiRTM30n5YtQa_6U26I7nXATDzh0FvXpVKHBP9Bur5ujEtuLQ5zEAIGZtLmSXH2rHPLpDrGRX706YZ0ujswlnMOE9UM5-aUsKm0Q9vY-GLHHLNJAdki8TpQLWrWbiGz2cZpCfxAAzp4KLfhO8FENlOAKidFMtlcvnZBuU_wucAGHlgqDeF4oXmleuCl5cGUQO6DGLL7eOF2DtmUoyViHoVQqG1-vPJToNGQS1Yffo4rNTUyJr832oz_h0kiI1vQUhVxhl23C6jwr8A09fZ0s71jkfEIQzANHmLoiPuTZVE8xBOU2AixiGDYYmA0K3d9OHHcC2jTKoq4P4-Iz_GzMKBwYn57sAnjt0r8dCslmsf1XbbEMKRKOcaTtxo5tdKymsApKW9vuUk2hEXVRPgi6fULCQ8SKesaprX7Umvxp6_vltRvI9JRl3Hq3-Kd0QsTJHTuozHVtt7Goayjfgt7Jx-XJ84f0QwxP5S6gE7mORItbJLf2mGSWmReCe_1Ydo5MFhDr08o8_cFKX0JkbKj4Btr7EUlKxYkuJA",
+  "encryptedAt": "2026-12-11T09:18:46.301Z"
+}
