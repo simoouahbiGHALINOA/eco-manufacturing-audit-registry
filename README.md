@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🏭 ⚙️ 📋 🔏 🧰 🌮 🦥 Manufacturing Audit Registry
+## 🏭 Manufacturing Audit Registry
 
-**About:** Validated manufacturing change records with an ordered SHA-256 integrity chain.
+**About ⚙️:** Validated manufacturing change records with an 📋 ordered SHA-256 integrity chain. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-manufacturing-audit-registry/](https://simoouahbighalinoa.github.io/eco-manufacturing-audit-registry/)
+🔏 **Website:** [https://simoouahbighalinoa.github.io/eco-manufacturing-audit-registry/](https://simoouahbighalinoa.github.io/eco-manufacturing-audit-registry/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🌮
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦥 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
