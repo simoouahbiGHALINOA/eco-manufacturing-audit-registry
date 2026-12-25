@@ -1,5 +1,5 @@
 {
-  "name": "eco-manufacturing-audit-registry",
+  "name": "@eco/manufacturing-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
